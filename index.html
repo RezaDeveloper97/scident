@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="fa" dir="rtl" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scident | دندانپزشکی تخصصی، دکتر هادی اسدیان و دکتر طاهره فتاح</title>
+<meta name="description" content="scident: درمان ریشه و جراحی میکروسکوپی با دکتر هادی اسدیان؛ زیبایی، ترمیم و دندانپزشکی کودک با دکتر طاهره فتاح. پاسداران، تهران.">
+<meta name="theme-color" content="#07173B">
+<link rel="preload" href="fonts/Estedad-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Vazirmatn-var.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className="js"</script>
+<style>
+@font-face{font-family:'Bricolage Grotesque';src:url('fonts/Bricolage-var.woff2') format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0041-005A,U+0061-007A}
+@font-face{font-family:'Estedad';src:url('fonts/Estedad-var.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Vazirmatn';src:url('fonts/Vazirmatn-var.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{
+  --bg:#F4F7FB; --paper:#fff; --ink:#07173B; --mu:#55637F; --line:#DCE4F0;
+  --blue:#1D4AE8; --blue-d:#1238B8; --aqua:#7BE3D2; --mint:#DDF6F1; --sky:#E6EDFD;
+  --rose:#EE5B72; --rose-d:#C53752; --blush:#FFE9E6;
+  --grad:linear-gradient(135deg,#1D4AE8 0%,#3B7BFF 100%);
+  --gradv:linear-gradient(135deg,#EE5B72 0%,#F58A7A 100%);
+  --fd:'Bricolage Grotesque','Estedad','Vazirmatn',system-ui,sans-serif;
+  --fb:'Vazirmatn',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --r:28px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html.lenis{scroll-behavior:auto}
+body{font-family:var(--fb);background:var(--bg);color:var(--ink);line-height:1.9;overflow-x:hidden;-webkit-font-smoothing:antialiased;transition:background-color 1.1s ease}
+body[data-tone=warm]{background:#FFF5F2}
+body[data-tone=sky]{background:#EEF3FC}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style:none}
+em{font-style:normal}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+::selection{background:var(--aqua);color:var(--ink)}
+h1,h2,h3,h4{font-family:var(--fd);font-weight:800;line-height:1.35;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,3.9rem);font-weight:850}
+section[id]{scroll-margin-top:90px}
+
+/* emphasis: colour + marker swash that draws in */
+.gt,.gtv{color:var(--blue);background:linear-gradient(rgba(123,227,210,.62),rgba(123,227,210,.62)) no-repeat 100% 90%/100% .28em;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size 1.1s var(--ease) .45s}
+.gtv{color:var(--rose-d);background-image:linear-gradient(rgba(255,190,180,.75),rgba(255,190,180,.75))}
+.hero h1 .gt{background-position:100% 74%;background-size:100% .22em}
+.js [data-r]:not(.in) .gt,.js [data-r]:not(.in) .gtv,.js body:not(.ready) .hero h1 .gt{background-size:0% .22em}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.9rem;font-weight:600;color:var(--blue-d);background:var(--paper);border:1px solid var(--line);padding:6px 16px;border-radius:99px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 4px rgba(123,227,210,.3)}
+.eyebrow.v{color:var(--rose-d)}
+.eyebrow.v i{background:var(--rose);box-shadow:0 0 0 4px rgba(238,91,114,.18)}
+.lead{font-size:1.1rem;color:var(--mu);max-width:56ch}
+.sample{display:inline-block;font-family:var(--fb);font-size:.7rem;font-weight:600;line-height:1;padding:4px 8px;border-radius:6px;background:#FFE9A8;color:#5c4500;margin-inline-start:6px;vertical-align:middle}
+.pad{padding:clamp(84px,10vw,150px) 0}
+section{position:relative}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:52px}
+.head h2{margin-top:18px}
+
+/* reveal system (only hides when JS is running) */
+.js [data-r]{opacity:0;transform:translateY(38px);transition:opacity .9s ease,transform 1.2s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r].in{opacity:1;transform:none}
+.js [data-r][data-split],.js [data-r=clip]{opacity:1;transform:none}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding-block:.14em;margin-block:-.14em}
+.wd>span{display:inline-block}
+.js [data-split] .wd>span{transform:translateY(118%) rotate(4deg);transform-origin:100% 100%;transition:transform 1.05s var(--ease);transition-delay:calc(var(--d,0s) + var(--i)*55ms)}
+.js [data-split].in .wd>span{transform:none}
+.js [data-r=clip] .cl{clip-path:inset(0 0 100% 0);transition:clip-path 1.4s var(--ease)}
+.js [data-r=clip].in .cl{clip-path:inset(0 0 0 0)}
+
+/* scroll progress */
+.prog{position:fixed;top:0;inset-inline:0;height:3px;z-index:60;background:linear-gradient(270deg,var(--blue),var(--aqua));transform:scaleX(0);transform-origin:100% 50%;pointer-events:none}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;flex:none;padding:0 30px;border-radius:99px;font-weight:700;font-size:1rem;white-space:nowrap;transition:transform .5s var(--ease),box-shadow .5s var(--ease),background .3s,border-color .3s,color .4s}
+.btn:before{content:"";position:absolute;z-index:-1;inset:0;border-radius:inherit;background:var(--ink);transform:translateY(102%);transition:transform .55s var(--ease)}
+.btn:hover:before{transform:none}
+.btn svg{transition:transform .5s var(--ease)}
+.btn:hover svg{transform:translateX(-5px)}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 16px 34px -14px rgba(29,74,232,.7)}
+.btn.pri:hover{transform:translateY(-3px);box-shadow:0 22px 40px -16px rgba(7,23,59,.55)}
+.btn.out{border:1.5px solid var(--line);background:var(--paper)}
+.btn.out:hover{border-color:var(--ink);color:#fff}
+.btn.wh{background:#fff;color:var(--ink)}
+.btn.wh:before{background:var(--aqua)}
+.btn.wh:hover{transform:translateY(-3px)}
+.btn.sm{height:46px;padding:0 22px;font-size:.92rem}
+
+/* intro: lens closes onto the page */
+.intro{display:none}
+.js .intro{position:fixed;inset:0;z-index:100;background:var(--ink);display:grid;place-items:center;clip-path:circle(150% at 50% 50%);transition:clip-path 1.25s cubic-bezier(.76,0,.24,1) .1s}
+.intro .w{display:flex;direction:ltr;font-family:var(--fd);font-size:clamp(3rem,10vw,7rem);font-weight:700;letter-spacing:-.03em;color:#fff;overflow:hidden;line-height:1.2}
+.intro .w span{display:block;transform:translateY(110%);animation:up .9s var(--ease) forwards;animation-delay:calc(var(--i)*60ms + .1s)}
+.intro:after{content:"";position:absolute;width:min(62vmin,460px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(123,227,210,.5);animation:ring 1.6s var(--ease) both}
+@keyframes up{to{transform:none}}
+@keyframes ring{from{transform:scale(.4);opacity:0}}
+body.ready .intro{clip-path:circle(0% at 50% 50%);pointer-events:none}
+
+/* nav */
+.nav{position:fixed;top:16px;inset-inline:0;z-index:50}
+.nav .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px;padding:0 12px 0 10px;border-radius:99px;background:rgba(255,255,255,.78);backdrop-filter:saturate(1.6) blur(18px);-webkit-backdrop-filter:saturate(1.6) blur(18px);border:1px solid rgba(220,228,240,.9);transition:box-shadow .4s}
+.nav.scrolled .bar{box-shadow:0 14px 40px -18px rgba(7,23,59,.3)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mk{width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand .mk svg{stroke:var(--aqua)}
+.brand b{display:block;direction:ltr;font-family:var(--fd);font-size:1.5rem;font-weight:700;line-height:1.1;letter-spacing:-.03em}
+.brand small{display:block;font-weight:500;font-size:.7rem;color:var(--mu);line-height:1.4}
+.links{display:flex;gap:2px}
+.links a{padding:8px 15px;border-radius:99px;font-size:.95rem;font-weight:500;transition:background .35s,color .35s}
+.links a:hover{background:var(--sky);color:var(--blue)}
+.links a.act{background:var(--ink);color:#fff}
+.burger{display:none;width:46px;height:46px;border-radius:50%;background:var(--sky);place-items:center}
+
+/* hero */
+.hero{padding:150px 0 0;overflow:hidden}
+.aur{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none;z-index:0}
+.aur.a{width:560px;height:560px;background:#C7D6FF;top:-180px;inset-inline-start:-140px;animation:float 14s ease-in-out infinite}
+.aur.b{width:480px;height:480px;background:#BFF1E7;top:120px;inset-inline-end:-160px;animation:float 18s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate3d(40px,50px,0) scale(1.1)}}
+.hero .g{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.7rem);font-weight:900;line-height:1.25;margin:22px 0}
+.hero h1 .ln{display:block;overflow:hidden;padding-block:.1em;margin-block:-.02em}
+.hero h1 .ln>span{display:block}
+.js .hero h1 .ln>span{transform:translateY(115%) rotate(3deg);transform-origin:100% 100%;transition:transform 1.2s var(--ease)}
+.js body.ready .hero h1 .ln>span{transform:none}
+body.ready .hero h1 .ln:nth-child(2)>span{transition-delay:.12s}
+body.ready .hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
+.js .hero .eyebrow,.js .hero .lead,.js .hero .cta{opacity:0;transform:translateY(20px);transition:opacity .9s ease .5s,transform 1.1s var(--ease) .5s}
+.js .hero .lead{transition-delay:.62s}.js .hero .cta{transition-delay:.74s}
+.js body.ready .hero .eyebrow,.js body.ready .hero .lead,.js body.ready .hero .cta{opacity:1;transform:none}
+.hero .cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:34px}
+.stage{position:relative;aspect-ratio:1/1.05;will-change:transform}
+.orb{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0%,#E9F0FF 48%,#CFF3EB 100%);box-shadow:inset 0 0 0 1px rgba(29,74,232,.12),0 50px 90px -50px rgba(29,74,232,.55)}
+.ticks{position:absolute;inset:-1%;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(29,74,232,.5) 0 .5deg,transparent .5deg 5deg);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 11px),#000 calc(100% - 10px));mask:radial-gradient(closest-side,transparent calc(100% - 11px),#000 calc(100% - 10px));rotate:var(--rot,0deg)}
+.orbit{position:absolute;inset:2.5%;border-radius:50%;border:1px solid rgba(29,74,232,.22);animation:spin 60s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:var(--blue);top:12%;left:12%;box-shadow:0 0 0 5px rgba(29,74,232,.15)}
+.orbit:after{top:auto;left:auto;bottom:10%;right:14%;background:var(--rose);width:10px;height:10px;box-shadow:0 0 0 5px rgba(238,91,114,.16)}
+.xh{position:absolute;inset:6%;border-radius:50%;pointer-events:none;background:linear-gradient(rgba(29,74,232,.16),rgba(29,74,232,.16)) 50% 0/1px 9% no-repeat,linear-gradient(rgba(29,74,232,.16),rgba(29,74,232,.16)) 50% 100%/1px 9% no-repeat,linear-gradient(rgba(29,74,232,.16),rgba(29,74,232,.16)) 0 50%/9% 1px no-repeat,linear-gradient(rgba(29,74,232,.16),rgba(29,74,232,.16)) 100% 50%/9% 1px no-repeat}
+@keyframes spin{to{transform:rotate(360deg)}}
+.js .orb,.js .ticks,.js .orbit,.js .xh{transform:scale(.6);opacity:0;transition:transform 1.5s var(--ease) .3s,opacity 1s ease .3s}
+.js .ticks{transition-delay:.45s}
+.js body.ready .orb,.js body.ready .ticks,.js body.ready .xh{transform:none;opacity:1}
+.js body.ready .orbit{opacity:1}
+.tooth{position:absolute;inset:8% 14% 6%;mix-blend-mode:multiply;translate:calc(var(--px,0)*-16px) calc(var(--py,0)*-16px);transition:opacity 1s ease .6s,transform 1.4s var(--ease) .6s,translate .7s ease-out}
+.js .tooth{opacity:0;transform:translateY(40px) scale(.92)}
+.tooth img{object-fit:contain;filter:hue-rotate(-42deg) saturate(1.15);-webkit-mask-image:radial-gradient(ellipse 50% 52% at 50% 48%,#000 78%,transparent 100%);mask-image:radial-gradient(ellipse 50% 52% at 50% 48%,#000 78%,transparent 100%);animation:bob 6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px) rotate(-2deg)}}
+.js body.ready .tooth{opacity:1;transform:none}
+.chip{position:absolute;z-index:2;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #fff;border-radius:22px;padding:10px 18px 10px 10px;box-shadow:0 24px 50px -20px rgba(7,23,59,.35);font-size:.82rem;line-height:1.6;color:var(--mu);translate:calc(var(--px,0)*14px) calc(var(--py,0)*14px);transition:opacity .9s ease,transform 1.1s var(--ease),translate .9s ease-out}
+.chip.c2{translate:calc(var(--px,0)*24px) calc(var(--py,0)*24px)}
+.js .chip{opacity:0;transform:translateY(24px)}
+.js body.ready .chip{opacity:1;transform:none}
+.chip b{display:block;font-size:.98rem;color:var(--ink)}
+.chip .av{width:50px;height:50px;border-radius:50%;overflow:hidden;flex:none;border:2px solid #fff;box-shadow:0 0 0 2px var(--blue)}
+.chip.c2 .av{box-shadow:0 0 0 2px var(--rose)}
+.chip.c1{top:12%;inset-inline-end:-4%;transition-delay:1s,1s,0s}
+.chip.c2{bottom:12%;inset-inline-start:-4%;transition-delay:1.15s,1.15s,0s}
+
+/* marquee */
+.mq{margin-top:64px;border-block:1px solid var(--line);overflow:hidden;padding:20px 0;direction:ltr}
+.mq .sk{will-change:transform}
+.mq .t{display:flex;gap:44px;width:max-content;animation:mq 40s linear infinite}
+.mq span{font-family:var(--fd);font-weight:700;font-size:1.1rem;white-space:nowrap;display:flex;align-items:center;gap:44px;direction:rtl}
+.mq span:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 1px var(--blue)}
+.mq span:nth-child(even):after{background:var(--rose);box-shadow:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* doctors */
+.doc{overflow:clip}
+.doc .g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.doc.rev .g{grid-template-columns:1.1fr .9fr}
+.doc.rev .media{order:2}
+.media{position:relative}
+.col{position:relative;isolation:isolate}
+.pic{position:relative;aspect-ratio:4/5;border-radius:36px;overflow:hidden;background:var(--sky)}
+.pic img{transform:scale(1.14);will-change:transform}
+.pic .tag{position:absolute;top:18px;inset-inline-start:18px;background:rgba(255,255,255,.9);padding:6px 14px;border-radius:99px;font-size:.78rem;font-weight:600}
+.badge{position:absolute;bottom:-22px;inset-inline-end:-18px;background:var(--ink);color:#fff;border-radius:26px;padding:20px 24px;font-size:.9rem;line-height:1.6;box-shadow:0 26px 50px -18px rgba(7,23,59,.6)}
+.js .badge{opacity:0;transform:translateY(30px) scale(.9);transition:opacity .8s ease .7s,transform 1.1s var(--ease) .7s}
+.js .in .badge{opacity:1;transform:none}
+.doc.rev .badge{background:var(--rose);inset-inline-end:auto;inset-inline-start:-18px;box-shadow:0 26px 50px -18px rgba(238,91,114,.7)}
+.badge b{display:block;font-family:var(--fd);font-size:2rem;font-weight:800;line-height:1.3;color:var(--aqua)}
+.doc.rev .badge b{color:#fff}
+.ghost{position:absolute;z-index:-1;top:-.42em;inset-inline-end:-.06em;font-family:var(--fd);font-size:clamp(7rem,19vw,17rem);font-weight:900;line-height:1;white-space:nowrap;color:var(--blue);opacity:.06;pointer-events:none;user-select:none;will-change:transform}
+.doc.rev .ghost{color:var(--rose)}
+.doc h2{margin:18px 0 6px}
+.doc .role{font-weight:700;color:var(--blue-d);margin-bottom:18px}
+.doc.rev .role{color:var(--rose-d)}
+.doc p{color:var(--mu);font-size:1.06rem;margin-bottom:14px}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 30px}
+.creds li{display:flex;gap:12px;align-items:center;padding:15px 18px;border:1px solid var(--line);background:var(--paper);border-radius:18px;font-weight:600;font-size:.95rem;transition:border-color .3s,background .3s,opacity .9s ease,transform 1.2s var(--ease)}
+.creds li:hover{border-color:var(--blue);background:var(--sky)}
+.creds li i{width:10px;height:10px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 1px var(--blue);flex:none}
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 30px}
+.area{border-radius:22px;padding:22px 18px;background:var(--blush);transition:transform .6s var(--ease),background .3s,opacity .9s ease}
+.area:hover{background:#FFD8D2}
+.js .area.in:hover{transform:translateY(-6px)}
+.area svg{margin-bottom:14px}
+.area b{display:block;font-family:var(--fd);font-size:1.15rem}
+.area small{color:var(--mu);font-size:.85rem;line-height:1.7;display:block}
+
+/* services */
+.tabs{display:inline-flex;gap:6px;padding:6px;background:var(--paper);border:1px solid var(--line);border-radius:99px;margin-bottom:34px;max-width:100%;overflow-x:auto}
+.tab{display:flex;align-items:center;gap:10px;height:52px;padding:0 22px 0 8px;border-radius:99px;font-weight:700;white-space:nowrap;color:var(--mu);transition:background .4s,color .4s}
+.tab .av{width:38px;height:38px;border-radius:50%;overflow:hidden;flex:none}
+.tab[aria-selected=true]{background:var(--ink);color:#fff}
+#t2[aria-selected=true]{background:var(--rose-d)}
+.panel{display:none}
+.panel.on{display:block}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(240px,auto);gap:18px}
+.card{position:relative;overflow:hidden;border-radius:var(--r);padding:28px;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:26px;transition:transform .7s var(--ease),box-shadow .7s var(--ease),border-color .4s}
+.js .panel.on .card{animation:cardin .9s var(--ease) both;animation-delay:calc(var(--n,0)*70ms)}
+@keyframes cardin{from{opacity:0;transform:translateY(34px) scale(.96)}}
+.card:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(123,227,210,.38),transparent 70%);opacity:0;transition:opacity .5s}
+.card:hover:before{opacity:1}
+.card:hover{transform:translateY(-8px);box-shadow:0 34px 60px -30px rgba(29,74,232,.45);border-color:transparent}
+.card .top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.card .no{font-family:var(--fd);font-weight:800;font-size:.9rem;color:var(--blue)}
+.card .en{font-size:.72rem;letter-spacing:.06em;color:var(--mu);direction:ltr}
+.card h3{font-size:1.4rem;position:relative;z-index:2}
+.card p{font-size:.94rem;color:var(--mu);margin-top:8px;position:relative;z-index:2;padding-inline-end:50px}
+.card .go{position:absolute;bottom:24px;inset-inline-end:24px;width:44px;height:44px;border-radius:50%;background:var(--sky);color:var(--blue);display:grid;place-items:center;z-index:2;transition:background .4s,color .4s,transform .6s var(--ease)}
+.card:hover .go{background:var(--ink);color:#fff;transform:rotate(45deg)}
+.card.tint{background:var(--mint);border-color:transparent}
+.card.sky{background:var(--sky);border-color:transparent}
+.card.big{grid-column:span 2;grid-row:span 2;background:var(--blue);border:0;color:#fff;padding:36px}
+.card.big.v{background:var(--gradv)}
+.card.big img{position:absolute;inset:0;opacity:.34;mix-blend-mode:luminosity;transition:transform 1.6s var(--ease),opacity .6s}
+.card.big:hover img{transform:scale(1.07);opacity:.46}
+.card.big:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,23,59,.82),transparent 62%)}
+.card.big.v:after{background:linear-gradient(0deg,rgba(110,20,45,.78),transparent 62%)}
+.card.big:before{background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.2),transparent 70%)}
+.card.big h3{font-size:clamp(1.7rem,3vw,2.5rem)}
+.card.big p,.card.big .en{color:rgba(255,255,255,.88);font-size:1rem;max-width:36ch}
+.card.big .no{color:#fff}
+.card.big .go{background:#fff;color:var(--ink)}
+.card.wide{grid-column:span 2}
+.card.dark{background:var(--ink);border:0;color:#fff}
+.card.dark p,.card.dark .en{color:rgba(255,255,255,.68)}
+.card.dark .no{color:var(--aqua)}
+.card.dark .go{background:rgba(255,255,255,.12);color:#fff}
+.card.dark:hover .go{background:var(--aqua);color:var(--ink)}
+.card .glow{position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(123,227,210,.42),transparent 65%);inset-inline-start:-80px;bottom:-110px;pointer-events:none}
+.card.photo{padding:0;min-height:260px}
+.card.photo img{position:absolute;inset:0;transition:transform 1.6s var(--ease)}
+.card.photo:hover img{transform:scale(1.06)}
+.card.photo .cap{position:absolute;z-index:2;bottom:14px;inset-inline:14px;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:20px;padding:16px 18px}
+.card.photo .cap p{padding:0;margin-top:2px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;position:relative;z-index:2}
+.tags span{font-size:.8rem;font-weight:600;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35)}
+.card:not(.big) .tags span{background:#fff;border-color:var(--line);color:var(--ink)}
+.tags .sample,.card:not(.big) .tags .sample{background:#FFE9A8;color:#5c4500;border-color:transparent}
+#p2 .card .no{color:var(--rose-d)}
+#p2 .card.big .no{color:#fff}
+#p2 .card.dark .no{color:#FFB3A8}
+#p2 .card.tint{background:var(--blush)}
+#p2 .card.sky{background:#FFF1DE}
+#p2 .card .go{background:var(--blush);color:var(--rose-d)}
+#p2 .card.sky .go,#p2 .card.big .go{background:#fff}
+#p2 .card.dark .go{background:rgba(255,255,255,.12);color:#fff}
+#p2 .card:hover .go{background:var(--ink);color:#fff}
+#p2 .card:before{background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,190,180,.5),transparent 70%)}
+#p2 .card:hover{box-shadow:0 34px 60px -30px rgba(238,91,114,.5)}
+
+/* before / after */
+.ba .g{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:center}
+.cmp{position:relative;direction:ltr;aspect-ratio:2.05/1;border-radius:32px;overflow:hidden;background:var(--sky);box-shadow:0 40px 80px -40px rgba(197,55,82,.45);--pos:50%;touch-action:pan-y;user-select:none}
+.cmp img{position:absolute;inset:0;pointer-events:none}
+.cmp .aft{clip-path:inset(0 0 0 var(--pos))}
+.cmp .lb{position:absolute;top:16px;z-index:3;padding:6px 16px;border-radius:99px;font-size:.85rem;font-weight:700;background:rgba(7,23,59,.62);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.cmp .lb.b{left:16px}.cmp .lb.a{right:16px;background:var(--rose)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;background:#fff;transform:translateX(-50%);z-index:3;box-shadow:0 0 20px rgba(0,0,0,.25)}
+.cmp .knob{position:absolute;top:50%;left:var(--pos);width:58px;height:58px;border-radius:50%;background:var(--ink);border:4px solid #fff;transform:translate(-50%,-50%);z-index:4;display:grid;place-items:center;color:var(--aqua);box-shadow:0 12px 30px -8px rgba(7,23,59,.7)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.cmp:has(input:focus-visible){outline:3px solid var(--blue);outline-offset:4px}
+.cases{display:flex;gap:12px;margin-top:18px}
+.case{flex:1;display:flex;align-items:center;gap:12px;padding:10px;border-radius:20px;border:1.5px solid var(--line);background:var(--paper);text-align:start;transition:border-color .3s,background .3s,transform .5s var(--ease)}
+.case:hover{transform:translateY(-3px)}
+.case .th{width:74px;height:46px;border-radius:12px;overflow:hidden;flex:none}
+.case b{display:block;font-size:.92rem;line-height:1.5}
+.case small{color:var(--mu);font-size:.78rem}
+.case[aria-pressed=true]{border-color:var(--rose);background:var(--blush)}
+.ba h2{margin:18px 0}
+.ba .hint{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:600;color:var(--rose-d)}
+.ba .hint svg{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(-8px)}}
+
+/* blog */
+.blog .g{display:grid;grid-template-columns:1.2fr 1fr;gap:18px}
+.feat{position:relative;border-radius:36px;overflow:hidden;min-height:480px;display:flex;align-items:flex-end;color:#fff;padding:36px}
+.feat img{position:absolute;inset:0;transition:transform 1.6s var(--ease)}
+.feat:hover img{transform:scale(1.05)}
+.feat:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,23,59,.94),rgba(29,74,232,.22) 72%)}
+.feat .in{position:relative;z-index:2}
+.cat{display:inline-block;font-size:.8rem;font-weight:700;padding:4px 14px;border-radius:99px;background:rgba(255,255,255,.2);margin-bottom:14px}
+.feat h3{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-bottom:10px}
+.feat p{opacity:.88;max-width:50ch}
+.posts{display:grid;gap:18px}
+.post{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;border:1px solid var(--line);background:var(--paper);border-radius:28px;padding:14px;transition:transform .6s var(--ease),border-color .3s,box-shadow .6s,opacity .9s ease}
+.js .post.in:hover{transform:translateY(-5px);border-color:transparent;box-shadow:0 30px 60px -34px rgba(29,74,232,.5)}
+.post .th{aspect-ratio:1;border-radius:20px;overflow:hidden}
+.post .th img{transition:transform 1.4s var(--ease)}
+.post:hover .th img{transform:scale(1.08)}
+.post .cat{background:var(--mint);color:#0B6457;margin-bottom:8px}
+.post h3{font-size:1.15rem;line-height:1.6}
+.post small{color:var(--mu)}
+.more{display:flex;align-items:center;justify-content:space-between;border-radius:28px;padding:22px 26px;background:var(--ink);color:#fff;font-weight:700;transition:background .4s,opacity .9s ease,transform 1.2s var(--ease)}
+.more:hover{background:var(--blue)}
+
+/* tech: lens swap */
+.tech .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:start}
+.tech .vis{position:sticky;top:110px;aspect-ratio:1/1.08;border-radius:40px;overflow:hidden;background:var(--ink)}
+.tech .vis img{position:absolute;inset:0;clip-path:circle(0% at 50% 50%);transform:scale(1.12);transition:clip-path 1.15s cubic-bezier(.65,0,.2,1),transform 1.8s var(--ease)}
+.tech .vis img.on{clip-path:circle(75% at 50% 50%);transform:scale(1);z-index:2}
+.tech .vis img.prev{clip-path:circle(75% at 50% 50%);z-index:1;transition:none}
+.tech .vis:after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(200deg,rgba(29,74,232,.04),rgba(7,23,59,.42));mix-blend-mode:multiply;pointer-events:none}
+.tech .ret{position:absolute;z-index:4;inset:0;margin:auto;width:58%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.55);pointer-events:none;rotate:var(--rot,0deg)}
+.tech .ret:before{content:"";position:absolute;inset:-9px;border-radius:50%;background:repeating-conic-gradient(rgba(255,255,255,.75) 0 .6deg,transparent .6deg 9deg);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));mask:radial-gradient(closest-side,transparent calc(100% - 7px),#000 calc(100% - 6px))}
+.tech .lab{position:absolute;z-index:5;bottom:20px;inset-inline:20px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:18px;padding:14px 18px;font-weight:700;font-size:.9rem}
+.tech .lab span:last-child{color:var(--blue);direction:ltr}
+.tech .pt{position:relative;padding:34px 0;border-top:1px solid var(--line);opacity:.32;transition:opacity .6s,padding .7s var(--ease)}
+.tech .pt:before{content:"";position:absolute;top:-1px;inset-inline-start:0;height:2px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:100% 50%;transition:transform .9s var(--ease)}
+.tech .pt.on{opacity:1;padding-inline-start:14px}
+.tech .pt.on:before{transform:none}
+.tech .pt .k{font-family:var(--fd);font-weight:800;color:var(--blue);font-size:.9rem}
+.tech .pt h3{font-size:clamp(1.3rem,2.2vw,1.8rem);margin:8px 0 10px}
+.tech .pt p{color:var(--mu)}
+.tech .it{margin-bottom:34px}
+.tech .it h2{margin:18px 0}
+
+/* process: panel opens to full bleed while scrolling */
+.proc{--g:0;background:var(--ink);color:#fff;overflow:hidden;clip-path:inset(0 calc((1 - var(--g))*min(3.6vw,max(14px,50vw - 650px))) round calc((1 - var(--g))*46px));will-change:clip-path}
+.proc .aur{opacity:.4}
+.proc .eyebrow{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:var(--aqua)}
+.proc .lead{color:rgba(255,255,255,.68)}
+.track{position:relative;height:3px;background:rgba(255,255,255,.14);border-radius:3px;margin:10px 0 44px}
+.track i{position:absolute;inset-block:0;inset-inline-start:0;width:0;background:linear-gradient(270deg,var(--blue),var(--aqua));border-radius:3px}
+.track i:after{content:"";position:absolute;inset-inline-end:-7px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 6px rgba(123,227,210,.2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative;z-index:1}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:28px;transition:background .6s,border-color .6s,transform .8s var(--ease),opacity .9s ease}
+.step .n{width:52px;height:52px;border-radius:16px;background:var(--aqua);color:var(--ink);display:grid;place-items:center;font-family:var(--fd);font-weight:800;font-size:1.2rem;margin-bottom:26px;transition:background .6s,color .6s,box-shadow .6s}
+.step h3{font-size:1.2rem;margin-bottom:10px;transition:color .6s}
+.step p{font-size:.94rem;color:rgba(255,255,255,.7);transition:color .6s}
+.js .step:not(.act){background:transparent;border-color:rgba(255,255,255,.09)}
+.js .step:not(.act) .n{background:transparent;color:rgba(255,255,255,.5);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.js .step:not(.act) h3{color:rgba(255,255,255,.5)}
+.js .step:not(.act) p{color:rgba(255,255,255,.34)}
+.js .step.in.act{transform:translateY(-8px)}
+
+/* review: words light up with scroll */
+.rev-b{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:40px;padding:clamp(34px,6vw,80px)}
+.rev-b .qm{font-family:var(--fd);font-size:clamp(5rem,12vw,10rem);font-weight:800;line-height:.8;color:var(--aqua);background:none}
+.rev-b blockquote{font-family:var(--fd);font-size:clamp(1.3rem,2.6vw,2.15rem);font-weight:650;line-height:1.85}
+.js .rev-b blockquote .q{opacity:.16;transition:opacity .5s ease}
+.js .rev-b blockquote .q.lit{opacity:1}
+.rev-b cite{display:block;font-style:normal;font-size:.95rem;font-weight:500;color:var(--mu);margin-top:22px}
+
+/* faq */
+.faq .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px)}
+.faq h2{margin:18px 0}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:var(--fd);font-weight:700;font-size:1.12rem;transition:color .3s,padding .5s var(--ease)}
+summary:hover{color:var(--blue);padding-inline-start:8px}
+summary::-webkit-details-marker{display:none}
+summary .pl{flex:none;width:38px;height:38px;border-radius:50%;background:var(--sky);color:var(--blue);display:grid;place-items:center;transition:transform .5s var(--ease),background .3s,color .3s}
+details[open] summary .pl{transform:rotate(45deg);background:var(--ink);color:var(--aqua)}
+details p{color:var(--mu);padding:0 0 26px;max-width:60ch}
+details[open] p{animation:fd .6s var(--ease)}
+@keyframes fd{from{opacity:0;transform:translateY(-10px)}}
+
+/* access */
+.acc .g{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.map{position:relative;border-radius:36px;overflow:hidden;background:var(--sky);min-height:480px}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map .pin{animation:pulse 2.4s ease-out infinite;transform-origin:262px 232px}
+@keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(1.9);opacity:0}}
+.map .route{stroke-dasharray:8 8;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+.map .addr{position:absolute;bottom:18px;inset-inline:18px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:rgba(255,255,255,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:22px;padding:18px 20px}
+.map .addr b{display:block}
+.map .addr small{color:var(--mu)}
+.ways{display:grid;gap:14px}
+.way{display:grid;grid-template-columns:54px 1fr auto;gap:16px;align-items:center;border:1px solid var(--line);background:var(--paper);border-radius:24px;padding:20px 22px;transition:border-color .3s,transform .6s var(--ease),background .3s,opacity .9s ease}
+.way:hover{border-color:var(--blue);background:var(--sky)}
+.js .way.in:hover{transform:translateX(-6px)}
+.way .ic{width:54px;height:54px;border-radius:16px;background:var(--ink);color:var(--aqua);display:grid;place-items:center;font-weight:800}
+.way b{display:block;line-height:1.6}
+.way small{color:var(--mu);font-size:.88rem}
+.way .t{font-weight:700;color:var(--blue);font-size:.9rem;white-space:nowrap}
+.hours{background:var(--ink);color:#fff;border-radius:24px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.hours small{color:rgba(255,255,255,.6);display:block}
+
+/* pre-footer: iris opens with scroll */
+.seen{margin:0 16px;border-radius:48px;overflow:hidden;position:relative;min-height:min(86vh,780px);display:grid;place-items:center;text-align:center;color:#fff;padding:90px 24px;background:#050F2B}
+.js .seen{clip-path:circle(calc(16% + var(--p,1)*60%) at 50% 50%);will-change:clip-path}
+.seen img{position:absolute;inset:0;transform:scale(1.25);will-change:transform;filter:hue-rotate(-40deg) saturate(1.1)}
+.seen:after{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center,rgba(5,15,43,.2),rgba(5,15,43,.78))}
+.seen .in{position:relative;z-index:2;max-width:900px}
+.seen h2{font-size:clamp(2.4rem,7vw,5.8rem);font-weight:900;line-height:1.35}
+.seen p{font-size:1.15rem;opacity:.88;margin:20px 0 34px}
+.seen .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.seen .btn.gh{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.seen .btn.gh:before{background:rgba(255,255,255,.14)}
+
+/* footer */
+footer{padding:90px 0 36px}
+footer .g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+footer h4{font-size:.9rem;color:var(--blue);margin-bottom:16px}
+footer li{color:var(--mu);font-size:.95rem;line-height:2.3}
+footer li a{transition:color .3s}
+footer li a:hover{color:var(--blue)}
+footer .ad{color:var(--mu);margin-top:18px;max-width:34ch}
+footer .giant{color:#C6D5FA;display:flex;justify-content:center;direction:ltr;overflow:hidden;font-family:var(--fd);font-size:clamp(5rem,23vw,21rem);font-weight:700;line-height:.86;letter-spacing:-.05em;margin-top:60px;padding-block:.06em .02em;user-select:none}
+footer .giant span{display:block;background:linear-gradient(180deg,#C6D5FA,rgba(198,213,250,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
+.js footer .giant span{transform:translateY(105%);transition:transform 1.3s var(--ease);transition-delay:calc(var(--i)*70ms)}
+.js footer .giant.in span{transform:none}
+.js footer .giant[data-r]{opacity:1;transform:none}
+footer .bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:1px solid var(--line);font-size:.85rem;color:var(--mu)}
+.fab{position:fixed;bottom:18px;inset-inline:16px;z-index:40;display:none}
+
+@media (max-width:1100px){
+  .links{display:none}.burger{display:grid}.nav .btn{display:none}
+  .nav.open .links{display:flex;flex-direction:column;position:absolute;top:80px;inset-inline:24px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:14px;box-shadow:0 30px 60px -20px rgba(7,23,59,.3);animation:fd .5s var(--ease)}
+  .nav.open .links a{padding:14px 18px;font-size:1.05rem}
+}
+@media (max-width:1000px){
+  .hero{padding-top:120px}
+  .hero .g,.doc .g,.doc.rev .g,.tech .g,.faq .g,.acc .g,.ba .g,.blog .g{grid-template-columns:1fr}
+  .doc.rev .media{order:0}
+  .stage{max-width:480px;margin-inline:auto;width:86%}
+  .bento{grid-template-columns:1fr 1fr}
+  .tech .vis{position:relative;top:0;aspect-ratio:4/3}
+  .tech .ret{width:auto;height:70%}
+  .tech .pt{opacity:1;padding:26px 0}
+  .steps{grid-template-columns:1fr 1fr}
+  footer .g{grid-template-columns:1fr 1fr}
+  .fab{display:flex}
+  footer{padding-bottom:110px}
+}
+@media (max-width:620px){
+  .bento{grid-template-columns:1fr}
+  .card.big,.card.wide{grid-column:auto}
+  .card.big{grid-row:auto;min-height:380px}
+  .steps,.creds,.areas{grid-template-columns:1fr}
+  .rev-b{grid-template-columns:1fr}
+  .badge{inset-inline-end:10px}.doc.rev .badge{inset-inline-start:10px}
+  .seen{margin-inline:8px;border-radius:32px}
+  footer .g{grid-template-columns:1fr}
+  .way{grid-template-columns:54px 1fr}.way .t{grid-column:2}
+  .cases{flex-direction:column}
+  .cmp{aspect-ratio:1.6/1;border-radius:24px}
+  .post{grid-template-columns:96px 1fr}
+  .chip{font-size:.74rem;padding:8px 14px 8px 8px}.chip .av{width:40px;height:40px}
+  .chip.c1{inset-inline-end:-6%}.chip.c2{inset-inline-start:-6%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .js [data-r],.js .chip,.js .tooth,.js .orb,.js .ticks,.js .orbit,.js .xh,.js .badge,.js .hero .eyebrow,.js .hero .lead,.js .hero .cta{opacity:1;transform:none}
+  .js .hero h1 .ln>span,.js [data-split] .wd>span,.js footer .giant span{transform:none}
+  .js [data-r=clip] .cl,.js .seen{clip-path:none}
+  .proc{--g:1}
+  .js .rev-b blockquote .q{opacity:1}
+  .js .intro{display:none}
+  .pic img,.seen img{transform:none!important}
+  .tooth,.chip{translate:none}
+  html{scroll-behavior:auto}
+}
+
+/* pop-out portraits: head and neck break out of the circle */
+.portrait{position:relative;aspect-ratio:1/1.26;max-width:500px;margin-inline:auto}
+.portrait .disc{position:absolute;inset-inline:0;bottom:0;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fff 0%,#E3EBFF 50%,#C6F0E8 100%);box-shadow:inset 0 0 0 1px rgba(29,74,232,.14),0 50px 90px -50px rgba(29,74,232,.55)}
+.portrait .disc:after{content:"";position:absolute;inset:-4.5%;border-radius:50%;background:repeating-conic-gradient(rgba(29,74,232,.45) 0 .5deg,transparent .5deg 5deg);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 9px),#000 calc(100% - 8px));mask:radial-gradient(closest-side,transparent calc(100% - 9px),#000 calc(100% - 8px))}
+.doc.rev .portrait .disc{background:radial-gradient(circle at 35% 25%,#fff 0%,#FFE9E6 50%,#FFC9C2 100%);box-shadow:inset 0 0 0 1px rgba(238,91,114,.16),0 50px 90px -50px rgba(238,91,114,.55)}
+.doc.rev .portrait .disc:after{background:repeating-conic-gradient(rgba(238,91,114,.5) 0 .5deg,transparent .5deg 5deg)}
+.portrait .cut{position:absolute;inset:0;overflow:hidden;border-radius:0 0 50% 50%/0 0 39.68% 39.68%}
+.portrait .cut img{position:absolute;top:1%;left:50%;width:92%;height:auto;max-width:none;object-fit:contain;translate:-50% 0;filter:drop-shadow(0 18px 24px rgba(7,23,59,.18))}
+.doc.rev .portrait .cut img{width:88%;left:55%}
+.portrait .tag{position:absolute;bottom:9%;inset-inline-end:4%;background:rgba(255,255,255,.92);padding:6px 14px;border-radius:99px;font-size:.78rem;font-weight:600}
+.js [data-r=clip] .disc{transform:scale(.72);opacity:0;transition:transform 1.3s var(--ease),opacity .8s ease}
+.js [data-r=clip].in .disc{transform:none;opacity:1}
+.js [data-r=clip] .cut img{transform:translateY(16%);opacity:0;transition:transform 1.3s var(--ease) .25s,opacity .8s ease .25s}
+.js [data-r=clip].in .cut img{transform:none;opacity:1}
+.chip{overflow:visible}
+.chip .av.pop{position:relative;width:64px;height:64px;overflow:visible;border:0;background:var(--sky);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--blue)}
+.chip.c2 .av.pop{background:var(--blush);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--rose)}
+.chip .av.pop>span{position:absolute;inset-inline:0;bottom:0;height:148%;overflow:hidden;border-radius:0 0 32px 32px}
+.chip .av.pop img{position:absolute;top:0;left:50%;width:122%;max-width:none;height:auto;translate:-50% 0}
+.tab .av{background:var(--sky)}
+@media (max-width:620px){.chip .av.pop{width:48px;height:48px}.chip .av.pop>span{border-radius:0 0 24px 24px}}
+@media (prefers-reduced-motion:reduce){.js [data-r=clip] .disc,.js [data-r=clip] .cut img{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+
+<div class="intro" aria-hidden="true"><div class="w"><span style="--i:0">s</span><span style="--i:1">c</span><span style="--i:2">i</span><span style="--i:3">d</span><span style="--i:4">e</span><span style="--i:5">n</span><span style="--i:6">t</span></div></div>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap"><div class="bar">
+    <a class="brand" href="#top" aria-label="scident، صفحه اصلی">
+      <span class="mk"><svg width="20" height="24" viewBox="0 0 60 72" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M10 8c7-5 13-3 20 0 7-3 13-5 20 0 8 7 3 21-1 28-3 7-3 30-10 30-6 0-5-19-9-19s-3 19-9 19c-7 0-7-23-10-30C7 29 2 15 10 8z"/></svg></span>
+      <span><b>scident</b><small>دندانپزشکی تخصصی</small></span>
+    </a>
+    <nav class="links" aria-label="منوی اصلی">
+      <a href="#asadian">دکتر اسدیان</a><a href="#fattah">دکتر فتاح</a><a href="#services">خدمات</a><a href="#results">قبل و بعد</a><a href="#blog">وبلاگ</a><a href="#faq">پرسش‌ها</a><a href="#access">دسترسی</a>
+    </nav>
+    <a class="btn pri sm" href="tel:02122875800">رزرو نوبت</a>
+    <button class="burger" id="burger" aria-label="باز کردن منو" aria-expanded="false"><svg width="20" height="14" viewBox="0 0 20 14" fill="none" stroke="#1D4AE8" stroke-width="2" stroke-linecap="round"><path d="M1 1h18M1 7h18M1 13h18"/></svg></button>
+  </div></div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" data-tone="cool">
+  <span class="aur a"></span><span class="aur b"></span>
+  <div class="wrap g">
+    <div>
+      <span class="eyebrow"><i></i>دو تخصص، یک مطب · پاسداران تهران</span>
+      <h1>
+        <span class="ln"><span>از ریشه</span></span>
+        <span class="ln"><span><em class="gt">تا لبخند،</em></span></span>
+        <span class="ln"><span>کنار شما هستیم.</span></span>
+      </h1>
+      <p class="lead">درمان ریشه و جراحی میکروسکوپی با دکتر هادی اسدیان؛ زیبایی، ترمیم و دندانپزشکی کودک با دکتر طاهره فتاح. همه در scident.</p>
+      <div class="cta">
+        <a class="btn pri" href="tel:02122875800">رزرو نوبت
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        <a class="btn out" href="#services">خدمات ما</a>
+      </div>
+    </div>
+    <div class="stage">
+      <span class="orb"></span><span class="ticks"></span><span class="orbit"></span><span class="xh"></span>
+      <div class="tooth"><img src="img/tooth.jpg" alt=""></div>
+      <a class="chip c1" href="#asadian"><span class="av pop"><span><img src="img/dr-asadian-cut.webp" alt=""></span></span><span><b>دکتر هادی اسدیان</b>متخصص درمان ریشه</span></a>
+      <a class="chip c2" href="#fattah"><span class="av pop"><span><img src="img/dr-fattah-cut.webp" alt=""></span></span><span><b>دکتر طاهره فتاح</b>زیبایی، ترمیم، کودک</span></a>
+    </div>
+  </div>
+  <div class="mq" aria-hidden="true"><div class="sk"><div class="t">
+    <span>درمان ریشه</span><span>زیبایی دندان</span><span>ترمیم همرنگ</span><span>دندانپزشکی کودک</span><span>جراحی میکروسکوپی</span><span>درمان مجدد ریشه</span><span>طراحی لبخند</span><span>سفید کردن دندان</span>
+    <span>درمان ریشه</span><span>زیبایی دندان</span><span>ترمیم همرنگ</span><span>دندانپزشکی کودک</span><span>جراحی میکروسکوپی</span><span>درمان مجدد ریشه</span><span>طراحی لبخند</span><span>سفید کردن دندان</span>
+  </div></div></div>
+</section>
+
+<!-- DR ASADIAN -->
+<section class="pad doc" id="asadian" data-tone="cool">
+  <div class="wrap g">
+    <div class="media" data-r="clip">
+      <div class="portrait"><span class="disc"></span><div class="cut"><img src="img/dr-asadian-cut.webp" alt="دکتر هادی اسدیان" loading="lazy"></div></div>
+      <div class="badge"><b>+۲۰ سال</b>تجربه در حفظ دندان طبیعی</div>
+    </div>
+    <div class="col">
+      <span class="ghost" data-x="-.14" aria-hidden="true">ریشه</span>
+      <span class="eyebrow" data-r><i></i>پزشکان scident</span>
+      <h2 data-split data-r style="--d:.06s">دکتر <span class="gt">هادی اسدیان</span></h2>
+      <div class="role" data-r style="--d:.1s">متخصص درمان ریشه (اندودانتیکس) و جراحی‌های میکروسکوپی</div>
+      <p data-r style="--d:.14s">دکتر هادی اسدیان با بیش از دو دهه تجربه، در تشخیص و درمان مشکلات پیچیده پالپ و کانال‌های ریشه فعالیت می‌کنند. تمرکز ایشان بر درمان دقیق و علمی است، با تجهیزات پیشرفته و تکنیک‌های روز، تا درمان با کمترین عارضه و نتیجه‌ای ماندگار انجام شود.</p>
+      <ul class="creds">
+        <li data-r style="--d:.18s"><i></i>جراح و دندانپزشک</li>
+        <li data-r style="--d:.22s"><i></i>بورد تخصصی اندودانتیکس</li>
+        <li data-r style="--d:.26s"><i></i>عضو هیئت علمی دانشگاه</li>
+        <li data-r style="--d:.3s"><i></i>نظام پزشکی ۹۷۱۰۸</li>
+      </ul>
+      <a class="btn out" href="#services" data-tabgo="t1" data-r style="--d:.34s">خدمات دکتر اسدیان
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- DR FATTAH -->
+<section class="pad doc rev" id="fattah" style="padding-top:0" data-tone="warm">
+  <div class="wrap g">
+    <div class="col">
+      <span class="ghost" data-x=".14" aria-hidden="true">لبخند</span>
+      <span class="eyebrow v" data-r><i></i>پزشکان scident</span>
+      <h2 data-split data-r style="--d:.06s">دکتر <span class="gtv">طاهره فتاح</span></h2>
+      <div class="role" data-r style="--d:.1s">دندانپزشک زیبایی، ترمیمی و کودکان</div>
+      <p data-r style="--d:.14s">دکتر طاهره فتاح در scident مسئول لبخندهای زیبا و دندان‌های سالم است: از طراحی لبخند و ترمیم‌های همرنگ تا اولین تجربه دندانپزشکی کودک شما، با حوصله و در فضایی آرام.<span class="sample">متن نمونه، با دکتر هماهنگ شود</span></p>
+      <div class="areas">
+        <div class="area" data-r style="--d:.18s"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#C53752" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.800 4.700L18.500 9.500l-4.700 1.800L12 16l-1.800-4.700L5.500 9.500l4.700-1.800z"/><path d="M19 15l.8 2.200L22 18l-2.200.8L19 21l-.8-2.200L16 18l2.200-.8z"/></svg><b>زیبایی</b><small>طراحی لبخند و سفید کردن</small></div>
+        <div class="area" data-r style="--d:.24s"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#C53752" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4c2-1.500 4-1 6 0 2-1 4-1.500 6 0 2.500 2 1 6-.3 8-1 2-1 8-3 8s-1.500-5-2.700-5-1 5-2.700 5-2-6-3-8C5 10 3.500 6 6 4z"/></svg><b>ترمیم</b><small>ترمیم همرنگ و بازسازی</small></div>
+        <div class="area" data-r style="--d:.3s"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#C53752" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.500 14.500c1 1.300 2.200 2 3.500 2s2.500-.7 3.500-2"/><path d="M9 10h.01M15 10h.01"/></svg><b>کودک</b><small>دندانپزشکی کودکان</small></div>
+      </div>
+      <a class="btn out" href="#services" data-tabgo="t2" data-r style="--d:.34s">خدمات دکتر فتاح
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+    </div>
+    <div class="media" data-r="clip">
+      <div class="portrait"><span class="disc"></span><div class="cut"><img src="img/dr-fattah-cut.webp" alt="دکتر طاهره فتاح" loading="lazy"></div><span class="tag">جای عکس دکتر فتاح</span></div>
+      <div class="badge"><b>۳ حوزه</b>زیبایی، ترمیم، کودک</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="pad svc" id="services" data-tone="sky">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" data-r><i></i>خدمات</span><h2 data-split data-r style="--d:.06s">هر دندان، <span class="gt">متخصص خودش.</span></h2></div>
+      <p class="lead" data-r style="--d:.12s">پزشک را انتخاب کنید تا خدمات همان تخصص را ببینید.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="خدمات بر اساس پزشک" data-r>
+      <button class="tab" role="tab" id="t1" aria-selected="true" aria-controls="p1"><span class="av"><img src="img/dr-asadian-cut.webp" style="object-position:50% 0" alt=""></span>درمان ریشه · دکتر اسدیان</button>
+      <button class="tab" role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1"><span class="av" style="background:var(--blush)"><img src="img/dr-fattah-cut.webp" style="object-position:50% 0" alt=""></span>زیبایی، ترمیم، کودک · دکتر فتاح</button>
+    </div>
+
+    <div class="panel on" id="p1" role="tabpanel" aria-labelledby="t1">
+      <div class="bento">
+        <a class="card big" href="#"><img src="img/micro_use.jpg" alt="" loading="lazy"><div class="top"><span class="no">۰۱</span><span class="en">Root Canal Therapy</span></div><div style="position:relative;z-index:2"><h3>درمان ریشه (عصب‌کشی)</h3><p>پاک‌سازی دقیق کانال‌ها زیر میکروسکوپ، با بی‌حسی مدرن. رایج‌ترین درمان برای نجات دندانی که عصب آن آسیب دیده است.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card" href="#"><div class="top"><span class="no">۰۲</span><span class="en">Retreatment</span></div><div><h3>درمان مجدد ریشه</h3><p>وقتی درمان قبلی کافی نبوده است.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card tint" href="#"><div class="top"><span class="no">۰۳</span><span class="en">Apicoectomy</span></div><div><h3>جراحی انتهای ریشه</h3><p>جراحی میکروسکوپی با دید مستقیم.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card sky" href="#"><div class="top"><span class="no">۰۴</span><span class="en">Dental Trauma</span></div><div><h3>ضربه‌های دندانی</h3><p>از شکستگی تاج تا بیرون افتادن دندان.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card" href="#"><div class="top"><span class="no">۰۵</span><span class="en">Complex Anatomy</span></div><div><h3>آناتومی‌های پیچیده</h3><p>کانال‌های کلسیفیه و خمیده.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card wide dark" href="#"><span class="glow"></span><div class="top"><span class="no">۰۶</span><span class="en">Internal Bleaching</span></div><div><h3>سفید کردن داخلی دندان</h3><p>بازگرداندن رنگ طبیعی دندان‌های عصب‌کشی‌شده.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card wide tint" href="#"><div class="top"><span class="no">۰۷</span><span class="en">Orofacial Pain</span></div><div><h3>تشخیص دردهای دهانی-صورتی</h3><p>تشخیص درد دندانی از سینوزیت، میگرن و مفصل فک.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+      </div>
+    </div>
+
+    <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2">
+      <div class="bento">
+        <a class="card big v" href="#"><img src="img/smile_close.jpg" alt="" loading="lazy"><div class="top"><span class="no">۰۱</span><span class="en">Cosmetic Dentistry</span></div><div style="position:relative;z-index:2"><h3>زیبایی و طراحی لبخند</h3><p>لبخندی هماهنگ با چهره شما، طبیعی و ماندگار.</p><div class="tags"><span>لمینت و ونیر</span><span>کامپوزیت</span><span>سفید کردن</span><span class="sample">فهرست نمونه</span></div></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card wide tint" href="#"><div class="top"><span class="no">۰۲</span><span class="en">Restorative</span></div><div><h3>ترمیم و بازسازی دندان</h3><p>ترمیم پوسیدگی و شکستگی با مواد همرنگ دندان.</p><div class="tags"><span>ترمیم همرنگ</span><span>بازسازی تاج</span><span class="sample">فهرست نمونه</span></div></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card photo wide" href="#"><img src="img/kid.jpg" style="object-position:50% 30%" alt="کودک در مطب دندانپزشکی" loading="lazy"><div class="cap"><div class="top"><span class="no">۰۳</span><span class="en">Pediatric</span></div><h3>دندانپزشکی کودک</h3><p>اولین تجربه‌ای آرام و بدون ترس برای فرزند شما.</p></div></a>
+        <a class="card sky" href="#"><div class="top"><span class="no">+</span><span class="en">Checkup</span></div><div><h3>معاینه دوره‌ای</h3><p>پیشگیری، بهتر از درمان.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card" href="#"><div class="top"><span class="no">+</span><span class="en">Kids Prevention</span></div><div><h3>پیشگیری در کودکان</h3><p>فلوراید و فیشورسیلانت.<span class="sample">نمونه</span></p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+        <a class="card wide dark" href="#results"><span class="glow"></span><div class="top"><span class="no">←</span><span class="en">Before / After</span></div><div><h3>نتیجه کار را ببینید</h3><p>نمونه‌های واقعی قبل و بعد از درمان.</p></div><span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="pad ba" id="results" data-tone="warm">
+  <div class="wrap g">
+    <div>
+      <span class="eyebrow v" data-r><i></i>نمونه کارها</span>
+      <h2 data-split data-r style="--d:.06s">قبل و بعد؛<br><span class="gtv">تفاوت را بکشید و ببینید.</span></h2>
+      <p class="lead" data-r style="--d:.12s">نمونه‌هایی از درمان‌های انجام‌شده در scident. دستگیره را به چپ و راست بکشید.</p>
+      <div class="hint" data-r style="--d:.18s"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>بکشید</div>
+    </div>
+    <div data-r style="--d:.1s">
+      <div class="cmp" id="cmp">
+        <img class="bef" id="befImg" src="img/03.webp" alt="قبل از درمان">
+        <img class="aft" id="aftImg" src="img/04.webp" alt="بعد از درمان">
+        <span class="lb b">قبل</span><span class="lb a">بعد</span>
+        <span class="bar"></span>
+        <span class="knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span>
+        <input type="range" min="0" max="100" value="50" id="cmpRange" aria-label="مقایسه قبل و بعد">
+      </div>
+      <div class="cases" role="group" aria-label="انتخاب نمونه">
+        <button class="case" aria-pressed="true" data-b="img/03.webp" data-a="img/04.webp"><span class="th"><img src="img/04.webp" alt=""></span><span><b>نمونه ۱</b><small>اصلاح رنگ</small></span></button>
+        <button class="case" aria-pressed="false" data-b="img/01.webp" data-a="img/02.webp"><span class="th"><img src="img/02.webp" alt=""></span><span><b>نمونه ۲</b><small>اصلاح فرم و نظم</small></span></button>
+        <button class="case" aria-pressed="false" data-b="img/05.webp" data-a="img/06.webp"><span class="th"><img src="img/06.webp" alt=""></span><span><b>نمونه ۳</b><small>بستن فاصله</small></span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="pad blog" id="blog" style="padding-top:0" data-tone="cool">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow" data-r><i></i>وبلاگ و مقالات</span><h2 data-split data-r style="--d:.06s">بدانید، <span class="gt">بهتر مراقبت کنید.</span></h2></div>
+      <a class="btn out" href="#" data-r style="--d:.12s">همه مقالات</a>
+    </div>
+    <div class="g">
+      <a class="feat" href="#" data-r><img src="img/smile_blue.jpg" alt="" loading="lazy"><div class="in"><span class="cat">پیشگیری</span><h3>پیشگیری از پوسیدگی دندان: راهنمای عملی برای همه</h3><p>بخش زیادی از پوسیدگی دندان با چند عادت ساده قابل پیشگیری است.</p></div></a>
+      <div class="posts">
+        <a class="post" href="#" data-r style="--d:.08s"><span class="th"><img src="img/checkup.jpg" alt="" loading="lazy"></span><span><span class="cat">بهداشت دهان</span><h3>جرم‌گیری دندان: واقعیت‌ها و باورهای اشتباه</h3><small>۴ دقیقه مطالعه</small></span></a>
+        <a class="post" href="#" data-r style="--d:.16s"><span class="th"><img src="img/room1.jpg" alt="" loading="lazy"></span><span><span class="cat">درمان</span><h3>ایمپلنت دندان: جایگزین مناسبی برای دندان از دست‌رفته؟</h3><small>۵ دقیقه مطالعه</small></span></a>
+        <a class="more" href="#" data-r style="--d:.24s"><span>مقالات تخصصی اندودانتیکس</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section class="pad tech" id="tech" style="padding-top:0" data-tone="sky">
+  <div class="wrap g">
+    <div class="vis" id="techVis">
+      <img class="on" src="img/micro_white.jpg" alt="میکروسکوپ دندانپزشکی" loading="lazy">
+      <img src="img/micro_proc.jpg" alt="" loading="lazy">
+      <img src="img/micro_lens.jpg" alt="" loading="lazy">
+      <img src="img/room_chair.jpg" alt="" loading="lazy">
+      <span class="ret" aria-hidden="true"></span>
+      <div class="lab"><span id="techLab">بزرگ‌نمایی با وضوح بالا</span><span id="techNo">01 / 04</span></div>
+    </div>
+    <div>
+      <div class="it">
+        <span class="eyebrow" data-r><i></i>تجهیزات و فناوری</span>
+        <h2 data-split data-r style="--d:.06s">آنچه چشم نمی‌بیند،<br><span class="gt">ما می‌بینیم.</span></h2>
+        <p class="lead" data-r style="--d:.12s">درمان‌های ریشه با دو میکروسکوپ <span class="ltr">Zeiss OPMI 6S</span> و <span class="ltr">Zumax 3200 3D</span> و تصویربرداری دیجیتال انجام می‌شود.</p>
+      </div>
+      <div class="pt on" data-t="بزرگ‌نمایی با وضوح بالا"><span class="k">۰۱</span><h3>دیدن جزئیات ظریف</h3><p>بزرگ‌نمایی با وضوح بالا برای دیدن کانال‌های فرعی و انحنادار.</p></div>
+      <div class="pt" data-t="تشخیص ترک و نشت"><span class="k">۰۲</span><h3>تشخیص دقیق ترک‌ها</h3><p>شناسایی ترک‌ها، نشت‌ها و شکست‌های ساختاری.</p></div>
+      <div class="pt" data-t="هدایت درمان با دید مستقیم"><span class="k">۰۳</span><h3>هدایت درمان‌های پیچیده</h3><p>درمان مجدد ریشه و جراحی اپیکوکتومی با دید مستقیم.</p></div>
+      <div class="pt" data-t="ضبط و مستندسازی"><span class="k">۰۴</span><h3>ضبط و مستندسازی</h3><p>مشاهده، ضبط و تحلیل لحظه‌ای مراحل درمان.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="pad proc" id="process" data-tone="cool">
+  <span class="aur a" style="background:#1D4AE8"></span><span class="aur b" style="background:#1FA896;top:auto;bottom:-200px"></span>
+  <div class="wrap" style="position:relative;z-index:1">
+    <div class="head">
+      <div><span class="eyebrow" data-r><i></i>روند درمان</span><h2 data-split data-r style="--d:.06s">چهار قدم روشن،<br>از اولین تماس تا بهبودی.</h2></div>
+      <p class="lead" data-r style="--d:.12s">نوع درمان، تعداد جلسات و روند کار پیش از شروع برای شما توضیح داده می‌شود.</p>
+    </div>
+    <div class="track"><i id="track"></i></div>
+    <div class="steps">
+      <div class="step" data-r><div class="n">۱</div><h3>مشاوره و معاینه</h3><p>بررسی کامل علائم، شرح حال و سوابق پزشکی.</p></div>
+      <div class="step" data-r style="--d:.08s"><div class="n">۲</div><h3>تشخیص دقیق</h3><p>تست‌های تخصصی و تصویربرداری دیجیتال.</p></div>
+      <div class="step" data-r style="--d:.16s"><div class="n">۳</div><h3>برنامه درمان</h3><p>انتخاب بهترین روش و توضیح شفاف جلسات.</p></div>
+      <div class="step" data-r style="--d:.24s"><div class="n">۴</div><h3>درمان و پیگیری</h3><p>اجرای دقیق درمان و پیگیری بهبودی.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEW -->
+<section class="pad">
+  <div class="wrap"><div class="rev-b" data-r>
+    <div class="qm" aria-hidden="true">«</div>
+    <div><blockquote id="quote">با وجود استرسی که از عصب‌کشی داشتم، درمان کاملاً بدون درد و با توضیحات کامل انجام شد. روند کار بسیار دقیق و حرفه‌ای بود.</blockquote><cite>حسن ابوالفتحی، عصب‌کشی</cite></div>
+  </div></div>
+</section>
+
+<!-- FAQ -->
+<section class="pad faq" id="faq" style="padding-top:0">
+  <div class="wrap g">
+    <div><span class="eyebrow" data-r><i></i>پرسش‌های متداول</span><h2 data-split data-r style="--d:.06s">پیش از مراجعه <span class="gt">بدانید.</span></h2><p class="lead" data-r style="--d:.12s">پاسخ سؤالتان اینجا نیست؟ تماس بگیرید: <a href="tel:02122875800" style="color:var(--blue);font-weight:700">۰۲۱-۲۲۸۷۵۸۰۰</a></p></div>
+    <div data-r style="--d:.1s">
+      <details open><summary>آیا درمان‌ها دردناک هستند؟<span class="pl"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></summary><p>بیشتر درمان‌ها با تکنیک‌های مدرن بی‌حسی و مراقبت ویژه انجام می‌شوند تا کمترین ناراحتی را تجربه کنید.</p></details>
+      <details><summary>هزینه درمان چگونه محاسبه می‌شود؟<span class="pl"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></summary><p>هزینه بر اساس نوع خدمت، شدت مشکل و نیاز به تجهیزات خاص تعیین می‌شود و پیش از شروع کار، شفاف اعلام می‌گردد.</p></details>
+      <details><summary>اولین مراجعه چه مراحلی دارد؟<span class="pl"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></summary><p>در اولین مراجعه، معاینه کامل انجام می‌شود و برنامه درمانی متناسب با نیاز شما تعیین می‌گردد.</p></details>
+      <details><summary>بعد از درمان چه مراقبت‌هایی لازم است؟<span class="pl"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 2v12M2 8h12"/></svg></span></summary><p>رعایت بهداشت دهان، مصرف داروها طبق دستور پزشک و مراجعه منظم برای پیگیری ضروری است.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section class="pad acc" id="access" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow" data-r><i></i>دسترسی و پارکینگ</span><h2 data-split data-r style="--d:.06s">رسیدن به scident، <span class="gt">بدون دردسر.</span></h2></div></div>
+    <div class="g">
+      <div class="map" data-r>
+        <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-label="نقشه موقعیت مطب">
+          <rect width="640" height="480" fill="#E6EDFD"/>
+          <g stroke="#fff" stroke-width="18" fill="none" stroke-linecap="round"><path d="M-20 150Q320 190 660 170"/><path d="M230-20Q250 230 270 500"/><path d="M-20 370Q320 340 660 360"/></g>
+          <g stroke="#fff" stroke-width="8"><path d="M460-20L440 500"/><path d="M-20 262L660 252"/><path d="M90-20L110 500"/></g>
+          <path class="route" d="M262 232L330 256L402 256L402 300" stroke="#1D4AE8" stroke-width="3" fill="none"/>
+          <rect x="380" y="298" width="46" height="46" rx="14" fill="#1D4AE8"/><text x="403" y="328" fill="#fff" font-family="Vazirmatn" font-weight="800" font-size="18" text-anchor="middle">P</text>
+          <rect x="482" y="190" width="46" height="46" rx="14" fill="#07173B"/><text x="505" y="220" fill="#fff" font-family="Vazirmatn" font-weight="800" font-size="18" text-anchor="middle">P</text>
+          <circle class="pin" cx="262" cy="232" r="26" fill="#3ACDB6"/>
+          <circle cx="262" cy="232" r="13" fill="#1D4AE8" stroke="#fff" stroke-width="4"/>
+          <text x="560" y="150" fill="#55637F" font-family="Vazirmatn" font-size="13" text-anchor="end">خیابان پاسداران</text>
+          <text x="222" y="80" fill="#55637F" font-family="Vazirmatn" font-size="13" transform="rotate(85 222 80)">خیابان گل‌نبی</text>
+        </svg>
+        <div class="addr"><div><b>برج زمرد، طبقه هشتم، واحد ۸۱</b><small>تهران، پاسداران، خیابان گل‌نبی</small></div><a class="btn pri sm" href="#">مسیریابی</a></div>
+      </div>
+      <div class="ways">
+        <div class="way" data-r><div class="ic">P</div><div><b>پارکینگ عمومی<span class="sample">نمونه</span></b><small>نام و نشانی پارکینگ نزدیک مطب</small></div><div class="t">۳ دقیقه پیاده</div></div>
+        <div class="way" data-r style="--d:.06s"><div class="ic">P</div><div><b>پارکینگ طبقاتی<span class="sample">نمونه</span></b><small>نام و نشانی پارکینگ دوم</small></div><div class="t">۶ دقیقه پیاده</div></div>
+        <div class="way" data-r style="--d:.12s"><div class="ic">M</div><div><b>مترو و تاکسی<span class="sample">نمونه</span></b><small>نزدیک‌ترین ایستگاه و مسیر پیاده</small></div><div class="t">نزدیک</div></div>
+        <div class="hours" data-r style="--d:.18s"><div><small>ساعات کاری</small><b>شنبه تا چهارشنبه، ۱۵ تا ۱۹</b></div><a class="btn wh sm" href="tel:02122875800"><span class="ltr">021-22875800</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRE-FOOTER -->
+<section class="seen" id="seen">
+  <img src="img/waves.jpg" alt="" loading="lazy">
+  <div class="in">
+    <h2 data-split data-r>لبخند شما، سزاوار دیده‌شدن است.</h2>
+    <p>از ریشه تا لبخند، در scident کنار شما هستیم.</p>
+    <div class="cta"><a class="btn wh" href="tel:02122875800">رزرو نوبت
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+      <a class="btn gh" href="tel:09106818430"><span class="ltr">0910-6818430</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="g">
+      <div>
+        <a class="brand" href="#top"><span class="mk"><svg width="20" height="24" viewBox="0 0 60 72" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M10 8c7-5 13-3 20 0 7-3 13-5 20 0 8 7 3 21-1 28-3 7-3 30-10 30-6 0-5-19-9-19s-3 19-9 19c-7 0-7-23-10-30C7 29 2 15 10 8z"/></svg></span><span><b>scident</b><small>دکتر هادی اسدیان · دکتر طاهره فتاح</small></span></a>
+        <p class="ad">تهران، پاسداران، خیابان گل‌نبی، برج زمرد، طبقه هشتم، واحد ۸۱</p>
+      </div>
+      <div><h4>تماس</h4><ul><li><a href="tel:02122875800">۰۲۱-۲۲۸۷۵۸۰۰</a></li><li><a href="tel:02122875600">۰۲۱-۲۲۸۷۵۶۰۰</a></li><li><a href="tel:09106818430">۰۹۱۰-۶۸۱۸۴۳۰</a></li><li><a href="mailto:info@scident.ir" class="ltr">info@scident.ir</a></li></ul></div>
+      <div><h4>پزشکان</h4><ul><li><a href="#asadian">دکتر هادی اسدیان</a></li><li><a href="#fattah">دکتر طاهره فتاح</a></li><li>شنبه تا چهارشنبه، ۱۵ تا ۱۹</li></ul></div>
+      <div><h4>دسترسی سریع</h4><ul><li><a href="#services">خدمات</a></li><li><a href="#results">قبل و بعد</a></li><li><a href="#blog">وبلاگ</a></li><li><a href="#access">دسترسی و پارکینگ</a></li></ul></div>
+    </div>
+    <div class="giant" data-r aria-hidden="true">scident</div>
+    <div class="bot"><span>کلیه حقوق این وب‌سایت متعلق به scident است.</span><span class="ltr">scident.ir</span></div>
+  </div>
+</footer>
+
+<a class="btn pri fab" href="tel:02122875800">تماس و رزرو نوبت</a>
+
+<script src="js/lenis.min.js"></script>
+<script>
+(function(){
+  var d=document, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(s,c){return (c||d).querySelector(s)}, $$=function(s,c){return [].slice.call((c||d).querySelectorAll(s))};
+  var clamp=function(v){return v<0?0:v>1?1:v};
+  var nav=$('#nav'), burger=$('#burger');
+
+  // ---- word splitting (whole words only, so Persian joining is never broken)
+  function split(el,cls){
+    var i=0;
+    (function walk(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if(c.nodeType===3){
+          var f=d.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function(p){
+            if(!p)return;
+            if(/^\s+$/.test(p)){f.appendChild(d.createTextNode(' '));return}
+            var s=d.createElement('span');s.textContent=p;
+            if(cls){s.className=cls;f.appendChild(s)}
+            else{s.style.setProperty('--i',i++);var o=d.createElement('span');o.className='wd';o.appendChild(s);f.appendChild(o)}
+          });
+          n.replaceChild(f,c);
+        }else if(c.nodeType===1&&c.tagName!=='BR'&&!c.classList.contains('sample'))walk(c);
+      });
+    })(el);
+  }
+  $$('[data-split]').forEach(function(el){split(el)});
+  var quote=$('#quote');split(quote,'q');var qs=$$('.q',quote);
+  var giant=$('footer .giant');giant.innerHTML=giant.textContent.split('').map(function(c,i){return '<span style="--i:'+i+'">'+c+'</span>'}).join('');
+  $$('.bento').forEach(function(b){$$('.card',b).forEach(function(c,i){c.style.setProperty('--n',i)})});
+
+  // ---- intro
+  var ready=function(){d.body.classList.add('ready')};
+  if(reduce)ready();else{var t0=Date.now();(d.fonts?d.fonts.ready:Promise.resolve()).then(function(){setTimeout(ready,Math.max(0,1500-(Date.now()-t0)))});setTimeout(ready,3500)}
+
+  // ---- tabs
+  var tabs=$$('.tab');
+  function pick(id){tabs.forEach(function(t){var on=t.id===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$('#'+t.getAttribute('aria-controls')).classList.toggle('on',on)})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){pick(t.id)});
+    t.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){var n=tabs[(i+1)%tabs.length];pick(n.id);n.focus()}})});
+  $$('[data-tabgo]').forEach(function(a){a.addEventListener('click',function(){pick(a.dataset.tabgo)})});
+
+  // ---- smooth scroll
+  var lenis=null;
+  if(!reduce&&window.Lenis){
+    try{lenis=new Lenis({duration:1.15,easing:function(t){return 1-Math.pow(1-t,4)}})}catch(e){lenis=null}
+  }
+  $$('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');
+    if(id.length>1&&$(id)){nav.classList.remove('open');burger.setAttribute('aria-expanded',false);if(lenis){e.preventDefault();lenis.scrollTo(id,{offset:-90})}}})});
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+
+  // ---- reveal on enter
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14,rootMargin:'0px 0px -6% 0px'});
+    $$('[data-r]').forEach(function(el){io.observe(el)});
+
+    // page tone follows the section in the middle of the screen
+    var tone=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)d.body.dataset.tone=e.target.dataset.tone})},{rootMargin:'-50% 0px -50% 0px'});
+    $$('[data-tone]').forEach(function(s){tone.observe(s)});
+
+    // nav: current section
+    var la=$$('.links a'), map={};la.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+    var nio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;la.forEach(function(a){a.classList.remove('act')});var a=map[e.target.id];if(a)a.classList.add('act')})},{rootMargin:'-45% 0px -54% 0px'});
+    $$('main section').forEach(function(s){nio.observe(s)});
+
+    // tech: lens swap
+    var pts=$$('.tech .pt'), ti=$$('#techVis img'), lab=$('#techLab'), no=$('#techNo'), cur=0, pt;
+    var tio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var i=pts.indexOf(e.target);if(i===cur)return;
+      pts.forEach(function(p,j){p.classList.toggle('on',j===i)});
+      ti.forEach(function(m){m.classList.remove('prev')});ti[cur].classList.add('prev');ti[cur].classList.remove('on');ti[i].classList.add('on');
+      var old=ti[cur];clearTimeout(pt);pt=setTimeout(function(){old.classList.remove('prev')},1200);
+      cur=i;lab.textContent=e.target.dataset.t;no.textContent='0'+(i+1)+' / 04'})},{rootMargin:'-45% 0px -45% 0px'});
+    pts.forEach(function(p){tio.observe(p)});
+  }else{$$('[data-r]').forEach(function(el){el.classList.add('in')})}
+
+  // ---- before / after
+  var cmp=$('#cmp'), range=$('#cmpRange'), bef=$('#befImg'), aft=$('#aftImg');
+  range.addEventListener('input',function(){cmp.style.setProperty('--pos',range.value+'%')});
+  $$('.case').forEach(function(c){c.addEventListener('click',function(){
+    $$('.case').forEach(function(x){x.setAttribute('aria-pressed',x===c)});
+    bef.src=c.dataset.b;aft.src=c.dataset.a;range.value=50;cmp.style.setProperty('--pos','50%')})});
+  if(!reduce&&'IntersectionObserver' in window){var hio=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;hio.disconnect();var s=performance.now();
+    (function sw(t){var p=(t-s)/1600;if(p>=1||range.matches(':active')){cmp.style.setProperty('--pos',range.value+'%');return}
+      cmp.style.setProperty('--pos',(50+Math.sin(p*Math.PI*2)*22)+'%');requestAnimationFrame(sw)})(s)},{threshold:.6});hio.observe(cmp)}
+
+  // ---- pointer: hero depth + card spotlight (mouse only)
+  if(!reduce&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+    var hero=$('.hero'), stage=$('.stage');
+    hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();
+      stage.style.setProperty('--px',((e.clientX-r.left)/r.width-.5).toFixed(3));stage.style.setProperty('--py',((e.clientY-r.top)/r.height-.5).toFixed(3))});
+    hero.addEventListener('pointerleave',function(){stage.style.setProperty('--px',0);stage.style.setProperty('--py',0)});
+    $$('.card').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+  }
+
+  // ---- scroll-linked
+  var prog=$('#prog'), par=$$('[data-p]'), ghosts=$$('.ghost'), track=$('#track'), proc=$('#process'), steps=$$('.step',proc), stepsEl=$('.steps',proc),
+      seen=$('#seen'), seenImg=$('img',seen), stage2=$('.stage'), ret=$('.tech .ret'), rev=$('.rev-b'),
+      mqT=$('.mq .t'), mqS=$('.mq .sk'), mqA=null, lastY=scrollY, vel=0, dirty=true;
+  function update(){
+    var vh=innerHeight, y=scrollY, max=d.documentElement.scrollHeight-vh;
+    nav.classList.toggle('scrolled',y>20);
+    if(reduce)return;
+    prog.style.transform='scaleX('+(max>0?clamp(y/max):0)+')';
+    if(y<vh*1.3){var hp=clamp(y/vh);stage2.style.transform='translate3d(0,'+(hp*70)+'px,0) scale('+(1-hp*.1)+')';stage2.style.setProperty('--rot',(y*.06)+'deg')}
+    par.forEach(function(el){var r=el.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;var c=(r.top+r.height/2-vh/2);el.style.transform='scale(1.14) translate3d(0,'+(c*-(+el.dataset.p))+'px,0)'});
+    ghosts.forEach(function(el){var r=el.parentNode.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;el.style.transform='translate3d('+((r.top+r.height/2-vh/2)*(+el.dataset.x))+'px,0,0)'});
+    var pr=proc.getBoundingClientRect();
+    if(pr.bottom>-50&&pr.top<vh+50){
+      proc.style.setProperty('--g',Math.min(clamp((vh-pr.top)/(vh*.6)),clamp(pr.bottom/(vh*.6))).toFixed(3));
+      var t=clamp((vh*.92-stepsEl.getBoundingClientRect().top)/(vh*.5));track.style.width=(t*100)+'%';
+      steps.forEach(function(s,i){s.classList.toggle('act',t*steps.length>i+.25)});
+    }
+    var rr=rev.getBoundingClientRect();
+    if(rr.bottom>0&&rr.top<vh){var n=Math.round(clamp((vh*.86-rr.top)/(vh*.5))*qs.length);qs.forEach(function(q,i){q.classList.toggle('lit',i<n)})}
+    if(ret){var tr=ret.getBoundingClientRect();if(tr.bottom>0&&tr.top<vh)ret.style.setProperty('--rot',(y*.05)+'deg')}
+    var sr=seen.getBoundingClientRect();
+    if(sr.bottom>0&&sr.top<vh){seen.style.setProperty('--p',clamp((vh-sr.top)/(vh*.85)).toFixed(3));
+      var p=clamp((vh-sr.top)/(vh+sr.height));seenImg.style.transform='scale('+(1.25-p*.22)+')'}
+    else if(sr.top>=vh)seen.style.setProperty('--p',0);
+  }
+  addEventListener('scroll',function(){dirty=true},{passive:true});
+  addEventListener('resize',function(){dirty=true});
+  if(reduce){addEventListener('scroll',update,{passive:true});update();return}
+  (function loop(t){
+    if(lenis)lenis.raf(t);
+    var y=scrollY, dv=y-lastY;lastY=y;vel+=(dv-vel)*.12;
+    if(Math.abs(vel)>.02){
+      if(!mqA&&mqT.getAnimations)mqA=mqT.getAnimations()[0]||null;
+      if(mqA)mqA.playbackRate=1+Math.min(7,Math.abs(vel)*.22);
+      mqS.style.transform='skewX('+Math.max(-7,Math.min(7,vel*.22))+'deg)';
+    }
+    if(dirty){dirty=false;update()}
+    requestAnimationFrame(loop);
+  })(0);
+})();
+</script>
+</body>
+</html>
